@@ -1,0 +1,53 @@
+<DOCTYPE html>
+    <html lang="eng">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+            <title>program-1 Event Registration</title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <div class="container">
+                <h1> Event Registration Form</h1>
+                <form id="registration">
+                    <label>Student Name</label>
+                    <input type="text" id="name"placeholder="Enter your name" required>
+                    <label>Email id</label>
+                    <input type="text"id="email"placeholder="Enter your email" required>
+                    <label>Roll No.</label>
+                    <input type="text" id="roll"placeholder="Enter your rollNo" required>
+                    <label>Mobile number</label>
+                    <input type="text" id="phno"placeholder="Enter your mobile no." required>
+                    <label>Branch</label>
+                    <select id="Branch">
+                        <Option>CSE</Option>
+                        <Option>MECH</Option>
+                        <Option>CIVIL</Option>
+                        <Option>EEE</Option>
+                    </select>
+                    <label>Gender</label>
+                    <div class="gender">
+                        <input type="radio" name="gender">Female
+                        <input type="radio" name="gender">Male
+                        <input type="radio" name="gender">Other
+                    </div>
+                    <label>Choose Event</label>
+                    <select id="event">
+                    <option>Hackathon</option>
+                    <option>Quiz</option>
+                    <option>Presentation</option>
+                    <option>Workshop</option>
+                    <option>Non Technical</option>
+                    </select>
+                    <button type="submit">Register</button>
+                </form>
+                <p id="message"></p>
+            </div>
+            <script src="script.js"></script>
+        </body>
+        </html>
+
+
+
+
+                        
